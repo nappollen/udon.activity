@@ -1,0 +1,14 @@
+{
+    "name": "nappollen.udon.activity",
+    "version": "1.0.0",
+    "displayName": "Nappollen Udon Activity",
+    "description": "",
+    "unity": "2022.3",
+    "readme": "README.md",
+    "license": "MIT",
+    "url": "https://github.com/nappollen/udon.activity",
+    "author": {
+        "name": "Nappollen"
+    }
+}
+

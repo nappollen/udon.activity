@@ -1,0 +1,19 @@
+{
+    "name": "Nappollen.Udon.Activity.Editor",
+    "rootNamespace": "Nappollen.Udon.Activity",
+    "references": [
+        "Nappollen.Udon.Activity.Runtime"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
+
