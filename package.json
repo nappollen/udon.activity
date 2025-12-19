@@ -2,13 +2,16 @@
     "name": "nappollen.udon.activity",
     "version": "1.0.0",
     "displayName": "Nappollen Udon Activity",
-    "description": "",
+    "description": "A VRChat Udon package to track and persist local player activity (playtime) using PlayerData.",
     "unity": "2022.3",
     "readme": "README.md",
     "license": "MIT",
     "url": "https://github.com/nappollen/udon.activity",
     "author": {
         "name": "Nappollen"
+    },
+    "dependencies": {
+        "com.vrchat.worlds": "^3.10.0"
     }
 }
 

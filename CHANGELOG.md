@@ -10,5 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 
 - Initial release
-- Package template created with `nappollen.packager`
+- `ActivityManager` script to track local player playtime.
+- Persistence support using VRChat `PlayerData`.
+- Configurable save interval.
 
